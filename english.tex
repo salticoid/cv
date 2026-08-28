@@ -1,0 +1,176 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% sections
+\titleformat{\section}
+{\large\bfseries}
+{}
+{0em}
+{}
+[\vspace{2pt}\titlerule]
+
+\titlespacing{\section}{0pt}{12pt}{8pt}
+\titlespacing{\section}{0pt}{12pt}{6pt}
+\pdfgentounicode=1
+
+% custom
+\newcommand{\resumeItem}[1]{
+\item \small #1
+}
+
+\newcommand{\resumeSubheading}[4]{
+\item
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+\textbf{#1} & #2 \\
+#3 & #4 \\
+\end{tabular*}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+\item
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+#1 & #2 \\
+\end{tabular*}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}}
+
+\renewcommand\labelitemi{$\bullet$}
+  
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Mauricio Ugarte}
+
+{\Large\bfseries Networking \& Infrastructure}
+
+Asunción, Paraguay \\
+\href{mailto:maauri.ug@gmail.com}{maauri.ug@gmail.com}
+\end{center}
+
+
+\section{Summary}
+\small{Computer Engineering student with 5+ years of experience in IT and Systems Administration, specializing in Networking, Virtualization Infrastructure, Cibersecurity, and Automation. Experience in SOC/CSIRT operations, Open Source, monitoring, and process automation in enterprise and government environments.}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {SEKIURA S.A.C.E.I.}{July 2025 - Present}
+      {Networking \& Infrastructure Engineer - SOC/CSIRT}{Asunción, Paraguay}
+      \resumeItemListStart
+        \resumeItem{Built observability stack: Elasticsearch, Logstash and Kibana for log processing, Zabbix/Grafana/Prometheus for monitoring and data visualization, n8n for automation (REST API), Docker/LXC/K3s for containerization.}
+        \resumeItem{Introduced Infrastructure as Code (IaC) practices using Terraform and Ansible for deployments and configuration.}
+        \resumeItem{Migrated and configured full redundancy for network and virtualization infrastructure.}
+        \resumeItem{Executed vulnerability assessments using OpenVAS and Wazuh, automated security incident containment via FortiGate Automation Stitches, n8n and Velociraptor.}
+        \resumeItem{Conducted forensic investigations, elaborated reports outlining breach impact, attack vectors, remediation steps and recommendations.}
+        \resumeItem{Linux, networking and compute infrastructure consulting for multiple customers.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Diviserv S.A.}{July 2024 - May 2025}
+      {Networking \& Open Source Engineer}{Asunción, Paraguay}
+      \resumeItemListStart
+        \resumeItem{Conducted network restructuring for outsourced clients including a government entity, following cibersecurity practices.}
+        \resumeItem{Deployed and configured Fortigate VM on cloud environments, managing Azure VNets and AWS VPCs.}
+        \resumeItem{Administered FortiGate Firewalls (VLANs, SSL/IPsec VPN, SSL inspection, BGP and OSPF routing), Aruba and Cisco Switches, and Unifi/Ubiquiti devices.}
+        \resumeItem{Deployed Zabbix as monitoring and alerting solution for servers, services and network devices.}
+        \resumeItem{Provided Help Desk, Networking and Linux support for banking institutions.}
+        \resumeItem{Configured NAS file servers and SAN (QNAP, HPE, IBM, Linux).}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Energy Marketing}{June 2022 - May 2024}
+      {Systems Administrator \& IT Help Desk}{Asunción, Paraguay}
+      \resumeItemListStart
+        \resumeItem{Managed Active Directory and Microsoft Exchange for 300+ active users, automating user creation and management, and computer setup response time with PowerShell, MDS and WDT.}
+        \resumeItem{Implemented Open Source solutions, internal websites (Flask), and databases to standardize reporting and documentation across departments.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[nosep,leftmargin=*]
+\item \textbf{Networking:} Fortinet (FortiGate, FortiManager, FortiAnalyzer), Cisco, Aruba, Ubiquiti, Check Point, Mikrotik.
+\item \textbf{Cibersecurity:} Wazuh, OpenVAS, Velociraptor, Vicarius.
+\item \textbf{Virtualization:} VMware, Hyper-V, KVM, Proxmox.
+\item \textbf{Monitoring:} Zabbix, Grafana, Prometheus, ELK Stack (Elasticsearch, Logstash, Kibana).
+\item \textbf{Windows:} Active Directory, Exchange, MDT, WDS.
+\item \textbf{Containers:} Docker, Podman, LXC, Kubernetes (learning).
+\item \textbf{Automation \& Orchestration:} Ansible, Terraform, n8n.
+\item \textbf{Cloud Infrastructure:} Azure, AWS.
+\item \textbf{Programming:} Python (Flask), Bash, PowerShell, SQL.
+\item \textbf{Other:} Git, Traefik, Nginx, Veeam Backup.
+\end{itemize}
+
+\section{Certifications}
+\begin{itemize}[nosep,leftmargin=*]
+\item Fortinet Certified Professional – Network Security (FCP) - NSE5
+\item Fortinet Certified Associate in Cybersecurity (FCA)
+\item Fortinet Certified Fundamentals in Cybersecurity (FCF)
+\item Zabbix Certified Specialist 7.0
+\end{itemize}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad Americana}{Asunción, Paraguay}
+      {Bachelor of Science in Computer Science - 3rd Year}{In progress}
+  \resumeSubHeadingListEnd
+
+\section{Courses \& Training}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Fortinet}{: FortiGate 7.6 Admin, FortiGate 7.4 Admin, FortiManager 7.4 Admin, FortiGate 7.4 Operator, Cybersecurity Intro 1.0 \& 2.0, Threat Landscape 2.0, Networking Fundamentals} \\
+     \textbf{Linux Foundation}{: Introduction to Linux (LFS101), Introduction to Kubernetes (LFS158)} \\
+     \textbf{Vicarius}{: Advanced Vulnerability Remediation - Architect \& Technical Training} \\
+     \textbf{Other}{: Unity Game Development (I+ Innovaciones Tecnológicas), Robotics 3-Year Full Course (Espacios de Ser)}
+    }}
+ \end{itemize}
+
+\section{Languages}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{English}{: C1 - Advanced Technical \& Professional} \\
+     \textbf{Spanish}{: Native} \\
+     \textbf{Portuguese}{: Native}
+    }}
+ \end{itemize}
+
+\end{document}
